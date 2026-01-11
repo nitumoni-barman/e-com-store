@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Admin Panel</div>
+        <div class="nav-links">
+            <a href="index.html">← Back to Shop</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1 style="margin-bottom: 20px;">Dashboard Overview</h1>
+        
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>Total Products</h3>
+                <div class="value" id="stat-total-products">0</div>
+            </div>
+            <div class="stat-card">
+                <h3>Total Views</h3>
+                <div class="value">1,245</div> </div>
+            <div class="stat-card">
+                <h3>Pending Orders</h3>
+                <div class="value">12</div> </div>
+            <div class="stat-card">
+                <h3>Revenue</h3>
+                <div class="value">$12,405</div> </div>
+        </div>
+
+        <div class="add-product-form">
+            <input type="text" id="new-title" placeholder="Product Title">
+            <input type="text" id="new-img" placeholder="Image URL (optional)">
+            <input type="number" id="new-price" placeholder="Price ($)">
+            <button onclick="addProduct()">+ Add Product</button>
+        </div>
+
+        <div class="admin-table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Image</th>
+                        <th>Title</th>
+                        <th>Price</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="admin-product-list">
+                    </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="admin.js"></script>
+</body>
+</html>
